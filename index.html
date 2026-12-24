@@ -7,6 +7,14 @@
   <meta name="description" content="Apresentação da identidade Avivah, tema de 2027 do Ministério Gilgal, criada por Lucas Lobo.">
   <meta name="theme-color" content="#8ECDCB">
   <link rel="icon" type="image/svg+xml" href="./icone.svg">
+  <script>
+    // Mesma regra do ANIMA em src/base.jsx: o botão "Ver com animações" vale também para o carregamento
+    (function () {
+      var ligou = false;
+      try { ligou = localStorage.getItem('avivah-movimento') === '1'; } catch (e) { /* sem armazenamento */ }
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches && !ligou) document.documentElement.classList.add('parado');
+    })();
+  </script>
   <style>
     /* O MiG é escrito como num pincel e o nome sai de trás da linha. Sem animação, o logo já aparece pronto. */
     #carregando { position: fixed; z-index: 100; inset: 0; display: grid; place-items: center; background: #FE5314; transition: transform .8s cubic-bezier(.7, 0, .2, 1); }
@@ -26,7 +34,7 @@
     @keyframes abrir { from { transform: scale(0); } }
     @keyframes esticar { from { transform: scaleY(0); } }
     @keyframes sair { from { transform: translateX(-195px); } }
-    @media (prefers-reduced-motion: reduce) { #carregando, #carregando * { animation: none !important; transition: none !important; } }
+    .parado #carregando, .parado #carregando * { animation: none !important; transition: none !important; }
   </style>
 </head>
 <body>

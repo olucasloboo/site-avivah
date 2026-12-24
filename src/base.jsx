@@ -12,9 +12,9 @@ export { gsap, ScrollTrigger, SplitText };
 
 // Quem desliga as animações no sistema recebe a versão parada, mas pode ligar o movimento pelo botão do site
 const escolha = () => { try { return localStorage.getItem('avivah-movimento'); } catch { return null; } };
-export const pediuCalma = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pediuCalma = matchMedia('(prefers-reduced-motion: reduce)').matches;
 export const ANIMA = !pediuCalma || escolha() === '1';
-export const trocarMovimento = () => { try { localStorage.setItem('avivah-movimento', ANIMA ? '0' : '1'); } catch { /* sem armazenamento */ } location.reload(); };
+export const ligarMovimento = () => { try { localStorage.setItem('avivah-movimento', '1'); } catch { /* sem armazenamento */ } location.reload(); };
 
 let lenis;
 export function useRolagemSuave() {

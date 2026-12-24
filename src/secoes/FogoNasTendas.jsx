@@ -37,7 +37,7 @@ export default function FogoNasTendas() {
           {PECAS.map(([c, d], i) => <path key={i} className={c} d={d} />)}
         </svg>
       </div>
-      <div className="camisa-texto"><h2 id="t-camisa">Fogo nas Tendas</h2><p>A frase do tema virou lettering para vestir. As chamas saem das letras, e a tenda se arma dentro da palavra.</p></div>
+      <div className="camisa-texto"><h2 id="t-camisa">Fogo nas Tendas</h2><p>A frase virou lettering para vestir. As chamas saem das letras, e a tenda se arma dentro da palavra.</p></div>
     </section>
   );
 }

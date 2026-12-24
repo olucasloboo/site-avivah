@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { gsap, useCena, ANIMA, trocarMovimento } from '../base.jsx';
+import { gsap, useCena, ANIMA, ligarMovimento } from '../base.jsx';
 import Ceu from '../Ceu.jsx';
 import { LETRAS, LOGO, DENTRO } from '../logo.js';
 import { VERSICULO } from '../dados.js';
@@ -49,7 +49,7 @@ export default function Abertura() {
         <cite className="abertura-fonte">{VERSICULO.fonte}</cite>
       </blockquote>
       <svg className="abertura-logo" ref={svg} preserveAspectRatio="none" aria-hidden="true">{LETRAS.map((d, i) => <path key={i} d={d} />)}</svg>
-      {!ANIMA && <button type="button" className="mover" onClick={trocarMovimento}>Ver com animações</button>}
+      {!ANIMA && <button type="button" className="mover" onClick={ligarMovimento}>Ver com animações</button>}
     </section>
   );
 }

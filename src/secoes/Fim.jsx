@@ -1,7 +1,8 @@
 import { useRef } from 'react';
 import Ceu from '../Ceu.jsx';
-import { Logo, irPara, ANIMA, pediuCalma, trocarMovimento } from '../base.jsx';
-import { INSTAGRAM } from '../dados.js';
+import { Logo, irPara } from '../base.jsx';
+
+const Seta = () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7" /></svg>;
 
 export default function Fim() {
   const estado = useRef({ noite: 1, cheia: 0, base: .42 });
@@ -9,10 +10,10 @@ export default function Fim() {
     <footer className="fim">
       <Ceu estado={estado} />
       <div className="fim-creditos">
-        <p>Identidade e peças por <a href={`https://www.instagram.com/${INSTAGRAM}/`} target="_blank" rel="noopener">Lucas Lobo</a></p>
+        <img src="./img/lucas-lobo.svg" width="558" height="131" alt="Lucas Lobo" loading="lazy" />
+        {/* São duas setas: no hover a primeira sai por cima e a segunda entra por baixo */}
+        <a className="subir" href="#inicio" aria-label="Voltar ao início" onClick={e => irPara(e, 'inicio')}><span><Seta /><Seta /></span></a>
         <img src="./img/mig.webp" width="223" height="78" alt="MiG, Ministério Gilgal" loading="lazy" />
-        <a href="#inicio" onClick={e => irPara(e, 'inicio')}>Ver de novo</a>
-        {pediuCalma && <button type="button" className="ligacao" onClick={trocarMovimento}>{ANIMA ? 'Desligar animações' : 'Ver com animações'}</button>}
       </div>
       <Logo />
     </footer>

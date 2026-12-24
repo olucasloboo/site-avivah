@@ -1,6 +1,5 @@
 import { useEffect } from 'react';
 import { useRolagemSuave, ScrollTrigger } from './base.jsx';
-import Topo from './secoes/Topo.jsx';
 import Abertura from './secoes/Abertura.jsx';
 import Conceito from './secoes/Conceito.jsx';
 import Resumo from './secoes/Resumo.jsx';
@@ -21,7 +20,6 @@ export default function App() {
   }, []);
   return (
     <>
-      <Topo />
       <main>
         <Abertura /><Conceito /><Resumo /><Cores /><Fontes /><FogoNasTendas /><Cultos /><AltoLugar /><Virada />
       </main>

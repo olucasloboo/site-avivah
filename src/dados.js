@@ -30,7 +30,7 @@ export const FONTES = [
 export const POSTS = [
   { id: 'celebracao', nome: 'Culto de Celebração', fundo: '#F9E6CD', cor: '#84251B', texto: 'Uma noite para celebrar e adorar. A foto mostra a igreja em adoração, e a moldura leva o azul-água do tema.',
     alt: 'Post do Culto de Celebração: jovem de braços erguidos no culto, moldura azul-água e o logo Avivah cortado no topo.' },
-  { id: 'casa', nome: 'Ele está na casa', fundo: '#FE5314', cor: '#2B0905', texto: 'A mesma estrutura muda de temperatura. Com a moldura laranja, o post fala da presença, e não da agenda.',
+  { id: 'casa', nome: 'Ele está na casa', fundo: '#84251B', cor: '#F9E6CD', texto: 'A mesma estrutura muda de temperatura. Com a moldura laranja, o post fala da presença, e não da agenda.',
     alt: 'Post Ele está na casa: homem de barba com o braço erguido, moldura laranja e o logo Avivah cortado no topo.' },
 ];
 
@@ -39,5 +39,3 @@ export const VIRADA = [
   { id: 'virada-tela', nome: 'Horizontal', l: 1920, a: 1080, m: [1920, 960], alt: 'Arte do Culto da Virada na horizontal.' },
   { id: 'virada-story', nome: 'Story', l: 1080, a: 1920, m: [1080, 640], alt: 'Arte do Culto da Virada para o story.' },
 ];
-
-export const INSTAGRAM = 'olucasloboo';
