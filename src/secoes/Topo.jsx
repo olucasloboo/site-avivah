@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { irPara } from '../base.jsx';
 
-const LINKS = [['conceito', 'Conceito'], ['cores', 'Cores'], ['camisa', 'Camisa'], ['cultos', 'Cultos'], ['virada', 'Virada']];
+const LINKS = [['conceito', 'Conceito'], ['cores', 'Cores'], ['fontes', 'Fontes'], ['camisa', 'Camisa'], ['cultos', 'Cultos'], ['virada', 'Virada']];
 
 /** O menu some quando a pessoa desce e volta quando ela sobe. */
 export default function Topo() {

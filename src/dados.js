@@ -22,8 +22,13 @@ export const CORES = [
   { nome: 'Creme', hex: '#F9E6CD', logo: '#FE5314', texto: '#84251B', nota: 'A nuvem e o tecido da tenda.' },
 ];
 
+export const FONTES = [
+  { id: 'epilogue', nome: 'Epilogue', nota: 'Fonte da identidade, sem serifa.', frase: VERSICULO.dia },
+  { id: 'fraunces', nome: 'Fraunces', nota: 'Fonte da identidade, com serifa.', frase: VERSICULO.noite },
+];
+
 export const POSTS = [
-  { id: 'celebracao', nome: 'Culto de Celebração', fundo: '#F9E6CD', cor: '#84251B', texto: 'O logo passa da borda e cobre o topo como uma tenda armada. Embaixo dele, a igreja reunida.',
+  { id: 'celebracao', nome: 'Culto de Celebração', fundo: '#F9E6CD', cor: '#84251B', texto: 'Uma noite para celebrar e adorar. A foto mostra a igreja em adoração, e a moldura leva o azul-água do tema.',
     alt: 'Post do Culto de Celebração: jovem de braços erguidos no culto, moldura azul-água e o logo Avivah cortado no topo.' },
   { id: 'casa', nome: 'Ele está na casa', fundo: '#FE5314', cor: '#2B0905', texto: 'A mesma estrutura muda de temperatura. Com a moldura laranja, o post fala da presença, e não da agenda.',
     alt: 'Post Ele está na casa: homem de barba com o braço erguido, moldura laranja e o logo Avivah cortado no topo.' },

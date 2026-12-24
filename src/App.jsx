@@ -5,6 +5,7 @@ import Abertura from './secoes/Abertura.jsx';
 import Conceito from './secoes/Conceito.jsx';
 import Resumo from './secoes/Resumo.jsx';
 import Cores from './secoes/Cores.jsx';
+import Fontes from './secoes/Fontes.jsx';
 import FogoNasTendas from './secoes/FogoNasTendas.jsx';
 import Cultos from './secoes/Cultos.jsx';
 import AltoLugar from './secoes/AltoLugar.jsx';
@@ -22,7 +23,7 @@ export default function App() {
     <>
       <Topo />
       <main>
-        <Abertura /><Conceito /><Resumo /><Cores /><FogoNasTendas /><Cultos /><AltoLugar /><Virada />
+        <Abertura /><Conceito /><Resumo /><Cores /><Fontes /><FogoNasTendas /><Cultos /><AltoLugar /><Virada />
       </main>
       <Fim />
     </>
