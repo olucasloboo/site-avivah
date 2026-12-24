@@ -1,0 +1,142 @@
+:root {
+  --agua: #8ECDCB; --laranja: #FE5314; --vinho: #84251B; --creme: #F9E6CD; --breu: #2B0905; --madrugada: #04181D;
+  --m: clamp(20px, 4vw, 72px);
+  --serifa: 'Fraunces Variable', Georgia, serif;
+  --sai: cubic-bezier(.16, 1, .3, 1);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; }
+html { -webkit-text-size-adjust: 100%; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-stopped { overflow: hidden; }
+body { background: var(--breu); color: var(--creme); font: 400 clamp(17px, 1.25vw, 21px)/1.55 'Sora Variable', system-ui, sans-serif; overflow-x: clip; }
+img, svg, canvas, video { display: block; max-width: 100%; }
+img { height: auto; user-select: none; }
+a { color: inherit; text-underline-offset: .2em; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
+section, footer { position: relative; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+[tabindex='-1']:focus { outline: none; }
+.so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+h2 { font-weight: 300; font-size: clamp(38px, 5.2vw, 92px); line-height: 1.04; letter-spacing: -.045em; text-wrap: balance; }
+h2 + p { margin-top: 1.3em; max-width: 27em; text-wrap: pretty; }
+.logo { fill: currentColor; width: 100%; }
+
+/* Luz e grão das peças */
+.pelicula { position: absolute; inset: 0; pointer-events: none; background: url(/img/luz-1400.webp) center / cover; mix-blend-mode: color-dodge; opacity: .75; }
+.pelicula::after { content: ''; position: absolute; inset: 0; background: url(/img/grao.webp); mix-blend-mode: hard-light; opacity: .25; }
+
+/* Menu */
+.topo { position: fixed; z-index: 30; top: 14px; left: 50%; display: flex; padding: 5px; border-radius: 14px; background: var(--creme); color: var(--vinho); transform: translate(-50%, -90px); transition: transform .6s var(--sai); }
+.topo.visivel { transform: translate(-50%, 0); }
+.topo a { padding: 9px clamp(8px, 1.2vw, 16px); border-radius: 10px; font-size: 14px; font-weight: 500; line-height: 1.4; text-decoration: none; }
+.topo a:hover { background: var(--vinho); color: var(--creme); }
+
+/* Abertura */
+.abertura { height: 100svh; min-height: 480px; overflow: hidden; background: linear-gradient(var(--agua), var(--creme)); }
+.ceu { position: absolute; inset: 0; width: 100%; height: 100%; }
+.abertura-logo { position: absolute; inset: 0; width: 100%; height: 100%; fill: var(--creme); }
+.versiculo { position: absolute; z-index: 1; top: clamp(44px, 9svh, 110px); left: var(--m); right: var(--m); color: var(--breu); }
+.versiculo p { max-width: 15em; font: italic 400 clamp(34px, min(5.2vw, 9.4svh), 92px)/1.06 var(--serifa); letter-spacing: -.025em; text-wrap: balance; }
+.versiculo cite { display: block; margin-top: 1.4em; font-style: normal; }
+.animada .versiculo p { display: grid; }
+.animada .versiculo p > span { grid-area: 1 / 1; }
+.animada .noite { align-self: end; color: var(--creme); visibility: hidden; }
+
+.mover { position: absolute; z-index: 2; top: clamp(20px, 4svh, 40px); right: var(--m); padding: 11px 20px; border-radius: 10px; background: var(--vinho); color: var(--creme); font-size: 16px; font-weight: 500; }
+.ligacao { text-decoration: underline; text-underline-offset: .2em; }
+
+/* Conceito */
+.conceito { min-height: 100svh; background: var(--laranja); overflow: hidden; }
+.conceito > svg { width: 100%; height: 60svh; fill: var(--creme); }
+.c-chama, .c-porta { fill: var(--laranja); }
+.conceito:not(.animada) .c-partes { display: none; }
+.passos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px; padding: 0 var(--m) var(--m); color: var(--breu); }
+.passos h2 { font-size: clamp(38px, 4.6vw, 82px); }
+.conceito.animada { height: 100svh; }
+.conceito.animada > svg { position: absolute; inset: 0; height: 100%; }
+.conceito.animada .passos { position: absolute; left: var(--m); top: 0; bottom: 0; width: 40vw; padding: 0; align-items: center; grid-template-columns: 1fr; }
+.conceito.animada .passo { grid-area: 1 / 1; visibility: hidden; }
+
+/* Resumo */
+.resumo { display: grid; align-items: center; min-height: 120svh; padding: 18svh var(--m); background: var(--creme); color: var(--vinho); }
+.resumo p { max-width: 21em; font-size: clamp(30px, 4.5vw, 80px); font-weight: 300; line-height: 1.16; letter-spacing: -.04em; }
+
+/* Cores */
+.cores { display: flex; height: 100svh; min-height: 560px; }
+.cor { position: relative; flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; padding: clamp(24px, 9svh, 90px) clamp(18px, 2vw, 36px) clamp(24px, 4svh, 44px); transition: flex-grow .9s var(--sai); }
+.cor:focus-visible { outline-offset: -8px; }
+.cor .logo { max-width: 560px; }
+.cor-dados { display: grid; width: 17em; max-width: 100%; }
+.cor-nome { font-size: clamp(28px, 2.7vw, 48px); font-weight: 300; letter-spacing: -.04em; line-height: 1.1; }
+.cor-hex { margin-top: .3em; font-weight: 600; }
+.cor-nota { min-height: 6.4em; margin-top: 1em; font-size: clamp(15px, 1.05vw, 18px); line-height: 1.5; }
+@media (hover: hover) and (min-width: 801px) { .cor:hover { flex-grow: 1.9; } }
+
+/* Camisa */
+.camisa { background: var(--vinho); overflow: hidden; }
+.camisa-palco { position: relative; aspect-ratio: 3/2; }
+.camisa-foto { width: 100%; height: 100%; }
+.camisa-vetor { position: absolute; overflow: visible; display: none; }
+.camisa-vetor .fil0 { fill: var(--laranja); }
+.camisa-vetor .fil1 { fill: var(--creme); }
+.camisa-texto { padding: 60px var(--m); }
+.camisa.animada { height: 100svh; }
+.camisa.animada .camisa-palco { position: absolute; width: max(100vw, 150svh); left: 50%; top: 50%; margin-left: calc(max(100vw, 150svh) / -2); margin-top: calc(max(100vw, 150svh) / -3); will-change: transform; }
+.camisa.animada .camisa-vetor { display: block; }
+.camisa.animada .camisa-foto { visibility: hidden; }
+.camisa.animada .camisa-texto { position: absolute; left: 0; bottom: 0; max-width: 31vw; padding: 0 0 var(--m) var(--m); }
+.camisa.animada h2 { font-size: clamp(34px, 3.4vw, 60px); }
+.camisa.animada p { font-size: clamp(16px, 1.1vw, 19px); }
+
+/* Posts */
+.post { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 6vw; min-height: 100svh; padding: clamp(70px, 9svh, 120px) var(--m); }
+.post .peca { justify-self: center; }
+.post.inverte .peca { order: 2; }
+.peca { display: block; cursor: zoom-in; }
+.post .peca img { width: auto; height: min(82svh, 55vw); aspect-ratio: 4/5; }
+.grande { width: 100%; height: 100%; max-width: none; max-height: none; padding: 3svh 20px; border: 0; background: rgb(20 4 2 / .94); cursor: zoom-out; }
+.grande::backdrop { background: none; }
+.grande img { width: 100%; height: 100%; object-fit: contain; }
+.grande button { position: absolute; top: 16px; right: 16px; padding: 10px 18px; border-radius: 10px; background: var(--creme); color: var(--vinho); font-weight: 500; }
+
+/* Alto Lugar */
+.alto { height: 100svh; min-height: 480px; overflow: hidden; background: var(--breu); isolation: isolate; }
+.alto-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.alto-logo { position: absolute; inset: 8svh 0 0; margin: auto; width: min(58vw, 100svh); height: auto; aspect-ratio: 21597/11220; fill: var(--creme); overflow: visible; }
+
+/* Virada */
+.virada { padding: clamp(90px, 16svh, 190px) var(--m); background: var(--madrugada); }
+.virada-topo { display: grid; grid-template-columns: 1.25fr 1fr; gap: 24px 6vw; align-items: end; }
+.virada-topo p { margin: 0; }
+.contagem { position: relative; margin-top: clamp(40px, 6vw, 90px); }
+.contagem video { width: 100%; height: auto; }
+.contagem button { position: absolute; left: 20px; bottom: 20px; padding: 11px 20px; border-radius: 10px; background: var(--creme); color: var(--madrugada); font-size: 16px; font-weight: 500; }
+.formatos { display: flex; gap: clamp(12px, 1.6vw, 28px); margin-top: clamp(12px, 1.6vw, 28px); }
+.formatos > div { flex: var(--r) 1 0; min-width: 0; }
+.formatos .peca, .formatos img { width: 100%; }
+.formatos p { margin-top: 12px; font-size: 16px; }
+
+/* Fim */
+.fim { display: flex; flex-direction: column; justify-content: space-between; gap: 60px; min-height: 100svh; padding: clamp(40px, 9svh, 100px) 4vw 7.5svh; background: var(--vinho); overflow: hidden; }
+.fim > .logo { position: relative; }
+.fim-creditos { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px; }
+.fim-creditos img { width: 170px; }
+
+@media (max-width: 800px) {
+  .mover { top: auto; bottom: 26px; right: auto; left: var(--m); }
+  .conceito.animada .passos { top: 60%; bottom: auto; width: auto; right: var(--m); align-items: start; }
+  .resumo { min-height: 100svh; }
+  .cores { flex-direction: column; height: auto; }
+  .cor { min-height: 50svh; gap: 40px; padding-top: 34px; }
+  .cor-nota { min-height: 0; }
+  .camisa.animada .camisa-texto { max-width: none; padding-right: var(--m); }
+  .post { grid-template-columns: 1fr; gap: 36px; align-content: center; }
+  .post.inverte .peca { order: 0; }
+  .post .peca img { width: 100%; height: auto; }
+  .alto-logo { width: 86vw; }
+  .virada-topo { grid-template-columns: 1fr; }
+  .contagem { margin-inline: calc(var(--m) * -1); }
+  .contagem button { position: static; margin: 14px var(--m) 20px; }
+  .formatos { flex-wrap: wrap; }
+  .formatos .virada-tela { order: -1; flex-basis: 100%; }
+}
