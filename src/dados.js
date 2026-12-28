@@ -1,30 +1,30 @@
 // Todos os textos do site ficam aqui.
 
 export const VERSICULO = {
-  dia: 'A nuvem do Senhor estava de dia sobre o tabernáculo,',
-  noite: 'e o fogo estava de noite sobre ele.',
-  fonte: 'Êxodo 40:38',
+  comeco: 'Eu vim para que tenham vida',
+  resto: 'e a tenham com abundância.',
+  fonte: 'João 10:10',
 };
 
 export const PASSOS = [
-  ['Primeiro, a tenda', 'No Êxodo, o tabernáculo é a tenda onde Deus encontra o povo. Aqui, ela representa a igreja.'],
-  ['Dentro dela, o fogo', 'À noite, quem olhava para a tenda via fogo. Essa chama é o avivamento.'],
-  ['Os dois formam o A', 'A letra que abre o nome já conta a história toda: há fogo na tenda.'],
+  ['Primeiro, o arrependimento', 'João Batista vem antes de Jesus e prepara o caminho, chamando o povo ao arrependimento.'],
+  ['Depois, o avivamento', 'Jesus vem e traz vida em abundância. A chama que se acende no logo é esse avivamento.'],
+  ['O fogo está no nome', 'A letra A, que abre Avivah, já traz a chama acesa por dentro.'],
 ];
 
-export const RESUMO = 'Avivah é o tema de 2027 do Ministério Gilgal. A ideia do fogo na tenda deu origem ao logo e chegou às cores, à camisa, aos cultos e à virada do ano.';
+export const RESUMO = 'Avivah é o tema de 2027 do Ministério Gilgal. Em hebraico, o nome significa primavera, a vida que renasce. Em português, lembra avivar. O fogo do logo une os dois sentidos.';
 
 // Cada painel mostra o logo como ele é aplicado naquela cor. Clicar copia o código.
 export const CORES = [
-  { nome: 'Água', hex: '#8ECDCB', logo: '#F9E6CD', texto: '#4A130D', nota: 'O céu de dia. Vem da Aqua Splash, cor do ano de 2027 da Pantone.' },
+  { nome: 'Água', hex: '#8ECDCB', logo: '#F9E6CD', texto: '#4A130D', nota: 'O frescor da primavera. Vem da Aqua Splash, cor do ano de 2027 da Pantone.' },
   { nome: 'Laranja', hex: '#FE5314', logo: '#F9E6CD', texto: '#2B0905', nota: 'A chama acesa.' },
-  { nome: 'Vinho', hex: '#84251B', logo: '#F9E6CD', texto: '#F9E6CD', nota: 'A noite em volta do fogo.' },
-  { nome: 'Creme', hex: '#F9E6CD', logo: '#FE5314', texto: '#84251B', nota: 'A nuvem e o tecido da tenda.' },
+  { nome: 'Vinho', hex: '#84251B', logo: '#F9E6CD', texto: '#F9E6CD', nota: 'A brasa que guarda o calor.' },
+  { nome: 'Creme', hex: '#F9E6CD', logo: '#FE5314', texto: '#84251B', nota: 'A luz que o fogo espalha.' },
 ];
 
 export const FONTES = [
-  { id: 'epilogue', nome: 'Epilogue', nota: 'Fonte da identidade, sem serifa.', frase: VERSICULO.dia },
-  { id: 'fraunces', nome: 'Fraunces', nota: 'Fonte da identidade, com serifa.', frase: VERSICULO.noite },
+  { id: 'epilogue', nome: 'Epilogue', nota: 'Fonte da identidade, sem serifa.', frase: VERSICULO.comeco },
+  { id: 'fraunces', nome: 'Fraunces', nota: 'Fonte da identidade, com serifa.', frase: VERSICULO.resto },
 ];
 
 export const POSTS = [
@@ -39,3 +39,6 @@ export const VIRADA = [
   { id: 'virada-tela', nome: 'Horizontal', l: 1920, a: 1080, m: [1920, 960], alt: 'Arte do Culto da Virada na horizontal.' },
   { id: 'virada-story', nome: 'Story', l: 1080, a: 1920, m: [1080, 640], alt: 'Arte do Culto da Virada para o story.' },
 ];
+
+// Pasta com todos os arquivos, aberta para quem tem o link.
+export const PASTA_DRIVE = 'https://drive.google.com/drive/folders/1LexOy0fTr6mi5CXDGUcNTauyv7_P5_Nx?usp=sharing';

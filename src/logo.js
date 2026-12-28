@@ -9,8 +9,8 @@ export const LETRAS = [
   'M18437.56 4364.86h890.87v1335.61h1629.06v-1335.61h890.87v4014.91h-890.87v-1717.24h-1629.06v1717.24h-890.87z',
 ];
 export const LOGO = { x: 2471.8, y: 3959.12, l: 19376.56, a: 4817.26 };
-// As partes do A: a tenda inteira, a chama recortada nela e a abertura ao lado da chama
-export const TENDA = 'M4902.4 4121.28L7332.99 8331.19H2471.8z';
+// As partes do A: o contorno inteiro, a chama recortada nele e a abertura ao lado da chama
+export const CONTORNO = 'M4902.4 4121.28L7332.99 8331.19H2471.8z';
 export const CHAMA = 'M4875.26 5409.95c143.82,387.13 42.03,949.92 -264.06,1231.34 -666.52,612.84 -829.03,1172.66 -587.1,1689.9L4515.43 8620.43c-601.55,-1312.04 1836.88,-1421.12 359.83,-3210.48z';
 export const PORTA = 'M5569.51 6839.4c-76.43,622.56 -255.08,838.01 -714.71,1208.41 -288.75,232.69 -340.87,409.05 -339.37,572.62L6128.93 8620V8331.19z';
 // Ponto mais largo da chama: é por ele que a câmera entra

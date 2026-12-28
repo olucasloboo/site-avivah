@@ -27,17 +27,17 @@ h2 + p { margin-top: 1.3em; max-width: 27em; text-wrap: pretty; }
 .pelicula::after { content: ''; position: absolute; inset: 0; background: url(/img/grao.webp); mix-blend-mode: hard-light; opacity: .25; }
 
 /* Abertura */
-.abertura { height: 100svh; min-height: 480px; overflow: hidden; background: linear-gradient(var(--agua), var(--creme)); }
-.ceu { position: absolute; inset: 0; width: 100%; height: 100%; }
+.abertura { height: 100svh; min-height: 480px; overflow: hidden; background: var(--breu); }
+.fogo { position: absolute; inset: 0; width: 100%; height: 100%; }
 .abertura-logo { position: absolute; inset: 0; width: 100%; height: 100%; fill: var(--creme); }
-.versiculo { position: absolute; z-index: 1; bottom: calc(7.5svh + 22.9vw + 8svh); left: var(--m); right: var(--m); color: var(--breu); font-family: var(--epilogue); text-align: center; }
+.versiculo { position: absolute; z-index: 1; bottom: calc(7.5svh + 22.9vw + 8svh); left: var(--m); right: var(--m); color: var(--creme); font-family: var(--epilogue); text-align: center; }
 .versiculo p { max-width: 17em; margin-inline: auto; font-size: clamp(28px, min(4.4vw, 8svh), 78px); font-weight: 500; line-height: 1.16; letter-spacing: -.03em; text-wrap: balance; }
 .versiculo cite { display: block; margin-top: 1.4em; font-style: normal; }
 .animada .versiculo p { display: grid; }
 .animada .versiculo p > span { grid-area: 1 / 1; }
-.animada .noite { align-self: end; color: var(--creme); visibility: hidden; }
+.animada .resto { align-self: end; visibility: hidden; }
 
-.mover { position: absolute; z-index: 2; top: clamp(20px, 4svh, 40px); right: var(--m); padding: 11px 20px; border-radius: 10px; background: var(--vinho); color: var(--creme); font-size: 16px; font-weight: 500; }
+.mover { position: absolute; z-index: 2; top: clamp(20px, 4svh, 40px); right: var(--m); padding: 11px 20px; border-radius: 10px; background: var(--creme); color: var(--vinho); font-size: 16px; font-weight: 500; }
 
 /* Conceito */
 .conceito { min-height: 100svh; background: var(--laranja); overflow: hidden; }
@@ -126,6 +126,12 @@ h2 + p { margin-top: 1.3em; max-width: 27em; text-wrap: pretty; }
 .formatos > div { flex: var(--r) 1 0; min-width: 0; }
 .formatos .peca, .formatos img { width: 100%; }
 .formatos p { margin-top: 12px; font-size: 16px; }
+
+/* Arquivos */
+.arquivos { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 36px 6vw; padding: clamp(80px, 16svh, 170px) var(--m); background: var(--creme); color: var(--vinho); }
+.abrir-pasta { padding: 18px 32px; border-radius: 10px; background: var(--vinho); color: var(--creme); font-weight: 500; text-decoration: none; transition: background .25s; }
+.abrir-pasta:hover { background: var(--breu); }
+.abrir-pasta:focus-visible { outline-color: var(--vinho); }
 
 /* Fim */
 .fim { display: flex; flex-direction: column; justify-content: space-between; gap: 60px; min-height: 100svh; padding: clamp(40px, 9svh, 100px) 4vw 7.5svh; background: var(--vinho); overflow: hidden; }

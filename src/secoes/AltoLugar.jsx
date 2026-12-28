@@ -16,7 +16,7 @@ export default function AltoLugar() {
   return (
     <>
       <section className="alto" id="alto-lugar" ref={ref} aria-label="Alto Lugar">
-        <Foto className="alto-foto" id="montanha" larguras={[1918, 1000]} l={1918} a={1080} tamanhos="(max-aspect-ratio: 16/9) 178vh, 100vw" loading="lazy" />
+        <Foto className="alto-foto" id="montanha" larguras={[1918, 1000]} l={1918} a={1080} tamanhos="(max-aspect-ratio: 16/9) 178vh, 100vw" fetchPriority="low" />
         <Pelicula />
         <svg className="alto-logo" viewBox={CAIXA} role="img" aria-label="Logo Alto Lugar, com o A em forma de montanha">{PECAS.map(([, d], i) => <path key={i} d={d} />)}</svg>
       </section>

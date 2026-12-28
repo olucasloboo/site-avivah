@@ -15,7 +15,7 @@ export function Peca({ foto, className = '', tamanhos }) {
   const [aberta, setAberta] = useState(false);
   return (
     <>
-      <button type="button" className={`peca ${className}`} aria-haspopup="dialog" aria-label={`Ampliar: ${foto.alt}`} onClick={() => setAberta(true)}><Foto {...foto} tamanhos={tamanhos} loading="lazy" /></button>
+      <button type="button" className={`peca ${className}`} aria-haspopup="dialog" aria-label={`Ampliar: ${foto.alt}`} onClick={() => setAberta(true)}><Foto {...foto} tamanhos={tamanhos} fetchPriority="low" /></button>
       {aberta && <Grande foto={foto} fechar={() => setAberta(false)} />}
     </>
   );
@@ -23,7 +23,7 @@ export function Peca({ foto, className = '', tamanhos }) {
 /** Seção de um post: a foto aparece primeiro e a moldura cresce em volta dela. */
 export default function Post({ id, nome, texto, fundo, cor, alt, inverte }) {
   const ref = useCena((el, $) => {
-    gsap.fromTo($('.peca img'), { clipPath: 'inset(24% 16% 24% 16% round 60px)', scale: 1.12 }, { clipPath: 'inset(0% 0% 0% 0% round 0px)', scale: 1, ease: 'none', scrollTrigger: { trigger: $('.peca')[0], start: 'top 90%', end: 'top 32%', scrub: .4 } });
+    gsap.fromTo($('.peca img'), { clipPath: 'inset(24% 16% 24% 16% round 60px)', scale: 1.12 }, { clipPath: 'inset(0% 0% 0% 0% round 0px)', scale: 1, ease: 'none', scrollTrigger: { trigger: $('.peca')[0], start: 'top 90%', end: 'top 55%', scrub: .4 } });
   });
   return (
     <section className={`post ${inverte ? 'inverte' : ''}`} ref={ref} style={{ background: fundo, color: cor }} aria-label={nome}>

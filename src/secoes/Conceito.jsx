@@ -1,9 +1,9 @@
 import { useEffect, useRef } from 'react';
 import { gsap, useCena } from '../base.jsx';
-import { A, LETRAS, LOGO, TENDA, CHAMA, PORTA } from '../logo.js';
+import { A, LETRAS, LOGO, CONTORNO, CHAMA, PORTA } from '../logo.js';
 import { PASSOS } from '../dados.js';
 
-/** A tenda sobe, o fogo abre espaço dentro dela e a letra A aparece. */
+/** O contorno do A sobe, o fogo se acende dentro dele e a letra aparece. */
 export default function Conceito() {
   const svg = useRef(null), camera = useRef({ t: 0 });
   const enquadrar = () => {
@@ -24,10 +24,10 @@ export default function Conceito() {
   const ref = useCena((el, $) => {
     el.classList.add('animada');
     camera.current.t = 0; enquadrar();
-    const passo = $('.passo'), [tenda] = $('.c-tenda');
+    const passo = $('.passo'), [contorno] = $('.c-contorno');
     gsap.set($('.c-a'), { autoAlpha: 0 });
     gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: el, pin: true, scrub: .5, start: 'top top', end: () => `+=${innerHeight * 3.6}` } })
-      .fromTo(tenda, { scaleY: 0, scaleX: 1.25, svgOrigin: '4902 8331' }, { scaleY: 1, scaleX: 1, duration: .16, ease: 'back.out(1.3)' }, 0)
+      .fromTo(contorno, { scaleY: 0, scaleX: 1.25, svgOrigin: '4902 8331' }, { scaleY: 1, scaleX: 1, duration: .16, ease: 'back.out(1.3)' }, 0)
       .fromTo(passo[0], { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: .07 }, .04)
       .to(passo[0], { autoAlpha: 0, y: -40, duration: .05 }, .25)
       .fromTo($('.c-chama'), { scaleY: 0, scaleX: .5, svgOrigin: '4270 8480' }, { scaleY: 1, scaleX: 1, duration: .18, ease: 'power2.out' }, .27)
@@ -45,9 +45,9 @@ export default function Conceito() {
   });
   return (
     <section className="conceito" id="conceito" ref={ref} aria-label="Conceito">
-      <svg ref={svg} role="img" aria-label="Logo Avivah: a letra A é uma tenda com uma chama dentro">
+      <svg ref={svg} role="img" aria-label="Logo Avivah: a letra A com uma chama dentro">
         <g className="c-partes">
-          <path className="c-tenda" d={TENDA} /><path className="c-chama" d={CHAMA} /><path className="c-porta" d={PORTA} />
+          <path className="c-contorno" d={CONTORNO} /><path className="c-chama" d={CHAMA} /><path className="c-porta" d={PORTA} />
         </g>
         <path className="c-a" d={A} />
         {LETRAS.slice(1).map((d, i) => <path className="c-resto" key={i} d={d} />)}
